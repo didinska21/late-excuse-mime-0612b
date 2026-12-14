@@ -2,7 +2,7 @@
 
 [![make.fun competition](https://make.fun/badge/u-zesty-kestrel-21-the-funniest-one-line-late-excuse-d1a8f0fb.svg)](https://make.fun/c/u-zesty-kestrel-21-the-funniest-one-line-late-excuse-d1a8f0fb)
 [![make.fun rank](https://make.fun/badge/u-zesty-kestrel-21-the-funniest-one-line-late-excuse-d1a8f0fb/didinska21/late-excuse-mime-0612b/rank.svg)](https://make.fun/c/u-zesty-kestrel-21-the-funniest-one-line-late-excuse-d1a8f0fb)
-[![make.fun reward](https://make.fun/badge/u-zesty-kestrel-21-the-funniest-one-line-late-excuse-d1a8f0fb/reward.svg)](https://make.fun/c/u-zesty-kestrel-21-the-funniest-one-line-late-excuse-d1a8f0fb)
+[![make.fun reward](https://make.fun/badge/u-zesty-kestrel-21-the-funniest-one-line-late-excuse-d1a8f0fb/didinska21/late-excuse-mime-0612b/reward.svg)](https://make.fun/c/u-zesty-kestrel-21-the-funniest-one-line-late-excuse-d1a8f0fb)
 
 A one-line late excuse, written by a tiny Python program using only the
 standard library.
