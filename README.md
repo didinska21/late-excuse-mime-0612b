@@ -16,3 +16,10 @@ cat /output/entry.txt
 
 The program creates `/output` if needed and writes the entry text to
 `/output/entry.txt`.
+
+## Entry
+
+> I got stuck in an elevator with a mime, and by the time we got out he'd
+> taught me to be trapped more convincingly.
+
+114 characters, under the 160-character cap.
